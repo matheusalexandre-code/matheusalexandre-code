@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" role="img" aria-label="Matheus Alexandre, estudante de Ciência da Computação, com foco em segurança de dados">
+<rect width="900" height="290" rx="14" fill="#0d1117"/><rect x=".5" y=".5" width="899" height="289" rx="14" fill="none" stroke="#30363d"/>
+<defs><path id="p" d="M568 73 L757 73 L757 136 L631 136 L631 199 L820 199 L820 94 L841 94 L841 220 L568 220 L568 73"/><pattern id="g" x="568" y="52" width="21" height="21" patternUnits="userSpaceOnUse"><rect width="16" height="16" rx="3" fill="#161b22"/></pattern></defs>
+<rect x="568" y="52" width="294" height="189" fill="url(#g)"/>
+<path fill="#0e4429" d="M694 94h16v16h-16zM694 178h16v16h-16zM694 220h16v16h-16zM736 52h16v16h-16zM736 94h16v16h-16zM757 115h16v16h-16zM778 136h16v16h-16zM778 178h16v16h-16zM799 73h16v16h-16zM799 178h16v16h-16zM820 94h16v16h-16zM820 199h16v16h-16zM841 178h16v16h-16z"/>
+<path fill="#006d32" d="M568 157h16v16h-16zM589 73h16v16h-16zM610 73h16v16h-16zM631 178h16v16h-16zM652 94h16v16h-16zM652 178h16v16h-16zM673 157h16v16h-16zM694 115h16v16h-16zM715 220h16v16h-16zM736 199h16v16h-16zM757 199h16v16h-16z"/>
+<path fill="#26a641" d="M568 220h16v16h-16zM610 136h16v16h-16zM610 199h16v16h-16zM631 52h16v16h-16zM631 73h16v16h-16zM652 136h16v16h-16zM673 52h16v16h-16zM673 73h16v16h-16zM673 199h16v16h-16zM694 52h16v16h-16zM694 199h16v16h-16zM715 178h16v16h-16zM736 136h16v16h-16zM757 220h16v16h-16zM778 115h16v16h-16zM778 157h16v16h-16zM799 157h16v16h-16zM820 157h16v16h-16z"/>
+<g><rect width="16" height="16" rx="4" fill="#6e40c9"/><animateMotion dur="14s" repeatCount="indefinite" begin="-3.161s"><mpath href="#p"/></animateMotion></g>
+<g><rect width="16" height="16" rx="4" fill="#6e40c9"/><animateMotion dur="14s" repeatCount="indefinite" begin="-3.387s"><mpath href="#p"/></animateMotion></g>
+<g><rect width="16" height="16" rx="4" fill="#8957e5"/><animateMotion dur="14s" repeatCount="indefinite" begin="-3.613s"><mpath href="#p"/></animateMotion></g>
+<g><rect width="16" height="16" rx="4" fill="#8957e5"/><animateMotion dur="14s" repeatCount="indefinite" begin="-3.839s"><mpath href="#p"/></animateMotion></g>
+<g><rect width="16" height="16" rx="4" fill="#a371f7"/><animateMotion dur="14s" repeatCount="indefinite" begin="-4.065s"><mpath href="#p"/></animateMotion></g>
+<g><rect width="16" height="16" rx="4" fill="#a371f7"/><animateMotion dur="14s" repeatCount="indefinite" begin="-4.290s"><mpath href="#p"/></animateMotion></g>
+<g><rect width="16" height="16" rx="4" fill="#b892ff"/><circle cx="5" cy="6" r="2" fill="#0d1117"/><circle cx="11" cy="6" r="2" fill="#0d1117"/><animateMotion dur="14s" repeatCount="indefinite" begin="-4.516s"><mpath href="#p"/></animateMotion></g>
+<text x="44" y="92" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="17" fill="#3fb950">$ whoami</text>
+<text x="42" y="148" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f6fc">Matheus Alexandre</text>
+<text x="44" y="188" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="21" fill="#c9d1d9">Ciência da Computação · Faculdade Impacta</text>
+<text x="44" y="220" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="21" fill="#b892ff">Rumo à segurança de dados</text>
+</svg>
